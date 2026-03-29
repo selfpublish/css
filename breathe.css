@@ -1,0 +1,79 @@
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: #0a0a0a;
+    overflow: hidden;
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+    color: #f5f5f5;
+  }
+
+  #bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 0%;
+    background: #eaeaea;
+    opacity: 0.9;
+  }
+
+  #center {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+  }
+
+  #breathTimer {
+    font-size: 3rem;
+  }
+
+  #countdown {
+    font-size: 1.5rem;
+    margin-top: 10px;
+    opacity: 0.7;
+  }
+
+  #phase {
+    margin-top: 10px;
+    font-size: 1rem;
+    opacity: 0.6;
+    letter-spacing: 2px;
+  }
+
+  #hint {
+    margin-top: 20px;
+    font-size: 0.8rem;
+    opacity: 0.4;
+  }
+
+  #controls {
+    position: fixed;
+    bottom: 20px;
+    width: 100%;
+    text-align: center;
+    font-size: 0.9rem;
+    opacity: 0.6;
+  }
+
+  #controls span {
+    margin: 0 10px;
+    cursor: pointer;
+  }
+
+#center {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  mix-blend-mode: difference;
+  pointer-events: none;
+}
+
+#controls {
+  pointer-events: auto;
+}
